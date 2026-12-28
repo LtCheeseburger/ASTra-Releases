@@ -1,12 +1,23 @@
 # ASTra Releases
 
-Prebuilt Windows downloads of ASTra, an NCAA Football 14 modding toolsuite.
+Prebuilt Windows x64 downloads of ASTra, a modding toolsuite for NCAA Football 14.
+
+**ASTra is in alpha.** Work on copies of your game files and keep separate backups.
 
 ## Install
-1. Download `ASTra-release.zip` from the [latest release](../../releases/latest).
-2. Extract it anywhere.
-3. Run `ASTra.exe`.
 
-The Windows x64 release (v0.1.2) includes Qt, the C++ runtime, and the animation bridge's .NET runtime. No separate .NET installation is required.
+1. Download `ASTra-release.zip` from the [latest release](https://github.com/LtCheeseburger/ASTra-Releases/releases/latest). The other ZIP labeled "Source code" does not contain the app.
+2. Extract the entire archive to a new writable folder. Keep the DLLs and subfolders together.
+3. Open the extracted folder and run `ASTra.exe`. For command-line tools, run `.\astra-cli.exe --help` in PowerShell.
+
+Qt, the C++ runtime and the animation bridge's .NET runtime are bundled. No separate installation is required.
+
+## Verify the download
+
+For v0.2.0 and later, compare the result of this PowerShell command with the contents of `ASTra-release.zip.sha256` on the release page.
+
+```powershell
+(Get-FileHash .\ASTra-release.zip -Algorithm SHA256).Hash
+```
 
 Source lives in a private repository.
