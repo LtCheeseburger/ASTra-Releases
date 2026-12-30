@@ -12,6 +12,10 @@ Prebuilt Windows x64 downloads of ASTra, a modding toolsuite for NCAA Football 1
 
 Qt, the C++ runtime and the animation bridge's .NET runtime are bundled. No separate installation is required.
 
+## Tutorials
+
+Never used ASTra before? The [ASTra wiki](wiki/README.md) shows you step by step how to change a jersey, duplicate a uniform, replace a texture, make a new uniform and make a new AST. The same pages are in the ZIP under `tutorials`.
+
 ## Verify the download
 
 For v0.2.0 and later, compare the result of this PowerShell command with the contents of `ASTra-release.zip.sha256` on the release page.
