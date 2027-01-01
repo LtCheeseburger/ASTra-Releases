@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0-beta.1 or newer. A test program opened all 790 heads in a copy of the game this way, and five of them from files too. Those five looked exactly the same both ways. The view is not the game, so check a finished head there too.
+This needs ASTra 0.5.0 or newer. A test program opened all 790 heads in a copy of the game this way, and five of them from files too. Those five looked exactly the same both ways. The view is not the game, so check a finished head there too.
 
 ## What you have at the end
 

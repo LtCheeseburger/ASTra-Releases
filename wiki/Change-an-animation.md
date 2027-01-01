@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0-beta.1 or newer. A test program did these steps with the real window on a copy of the game. Nobody has seen a changed animation in the game yet, so keep your first one simple and easy to spot.
+This needs ASTra 0.5.0 or newer. A test program did these steps with the real window on a copy of the game. Nobody has seen a changed animation in the game yet, so keep your first one simple and easy to spot.
 
 ## What you have at the end
 

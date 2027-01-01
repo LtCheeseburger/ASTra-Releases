@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0-beta.1 or newer. A test program did these steps on a copy of the game, with 24 real files from Arizona's DLC uniforms. From the file each one looked exactly the same as from the team's own list. The preview is not the game, so check the finished uniform there too.
+This needs ASTra 0.5.0 or newer. A test program did these steps on a copy of the game, with 24 real files from Arizona's DLC uniforms. From the file each one looked exactly the same as from the team's own list. The preview is not the game, so check the finished uniform there too.
 
 ## What you have at the end
 

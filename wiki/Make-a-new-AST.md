@@ -115,6 +115,8 @@ To change how it looks, go on with [Make a new uniform](Make-a-new-uniform.md#2-
 
 The game needs both files. Without the list it doesn't know the part, and without the part the list names a file that isn't there.
 
+Do you play in the PS3 recomp? [See it in the game](Add-a-uniform-part-to-the-PS3-recomp.md#2-see-it-in-the-game) on its own page replaces these steps.
+
 ### RPCS3
 
 1. Close RPCS3.

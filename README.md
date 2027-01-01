@@ -14,11 +14,16 @@ Qt, the C++ runtime and the animation bridge's .NET runtime are bundled. No sepa
 
 ## Update
 
-From v0.5.0-beta.1 on, ASTra updates itself: click the version number at the top right. v0.4.2 and older can't do that, so install the next version by hand once, as above. Your settings, game library and drafts stay. [More about updates](wiki/Update-ASTra.md)
+ASTra updates itself: click the version number at the top right. v0.4.2 and older can't do that, so install v0.5.0 or newer by hand once, as above. Your settings, game library and drafts stay. [More about updates](wiki/Update-ASTra.md)
 
 ## Tutorials
 
-Never used ASTra before? The [ASTra wiki](wiki/README.md) shows you step by step how to change a jersey, duplicate a uniform, replace a texture, make a new uniform and make a new AST. More pages show how to look at uniform files and heads, change shapes and animations, and update ASTra. Those need v0.5.0-beta.1 or newer. The same pages are in the ZIP under `tutorials`.
+Never used ASTra before? Start with the page for the way you play:
+
+- **PS3 recomp**, the [Windows version of the PS3 game](https://github.com/LtCheeseburger/NCAAFootball14-PS3Recomp): [Your first change in the PS3 recomp](wiki/Your-first-change-in-the-PS3-recomp.md), then [add a uniform part](wiki/Add-a-uniform-part-to-the-PS3-recomp.md) and [make and install mods](wiki/Make-and-install-mods-for-the-PS3-recomp.md).
+- **RPCS3 or a PS3:** [Getting started](wiki/Getting-started.md).
+
+The [ASTra wiki](wiki/README.md) has all pages: uniforms, textures, heads, shapes, animations, mods and updates. The same pages are in the ZIP under `tutorials`.
 
 ## Verify the download
 

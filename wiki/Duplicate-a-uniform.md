@@ -43,7 +43,7 @@ An EDAT is a locked PS3 file. ASTra unlocks it when it opens it and locks it aga
 ## A. Copy one part
 
 1. In the game window, choose **Game > Uniforms**.
-   You see "Indexing TEAM records and archive references…", then a window that asks for the team. If ASTra asks "Choose the source database" first, keep the suggested one and click **OK**.
+   ASTra may show "Reading new and changed game files…" for a moment. Then a window asks for the team. If ASTra asks "Choose the source database" first, keep the suggested one and click **OK**.
 2. Under **Select team**, choose Air Force and click **OK**.
    You see a tab that starts with "Uniform Editor" and a player wearing the uniform.
 3. In the list under **PRESETS**, choose the uniform whose helmet you want to copy.
@@ -129,6 +129,8 @@ You only need this for teams like Air Force.
 Why is there a second listing? A uniform in `Pack0` can only use parts that `Pack0` lists itself. So ASTra lists the other five parts there again. Until you remove them, they can show twice in the game's lists.
 
 ## See it in the game
+
+Do you play in the PS3 recomp? [See it in the game](Add-a-uniform-part-to-the-PS3-recomp.md#2-see-it-in-the-game) on its own page replaces these steps.
 
 After A and C:
 

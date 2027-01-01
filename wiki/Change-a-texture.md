@@ -76,7 +76,7 @@ You see your picture. Hold down **Hold for original** to see the old one.
 
 For a moment you see "Saved." and "AST backup created next to qkl_fe2ig.ast." at the bottom.
 
-To see it in the game, copy the archive as in [part 6 of Getting started](Getting-started.md#6-put-the-file-into-the-game). Changed textures have only been seen in RPCS3 with the College Football Revamped mod, never on a PS3.
+To see it in the game, copy the archive as in [part 6 of Getting started](Getting-started.md#6-put-the-file-into-the-game). In the PS3 recomp, [just start the game](Your-first-change-in-the-PS3-recomp.md#7-play). Changed textures have only been seen in RPCS3 with the College Football Revamped mod, never on a PS3.
 
 ## Which textures you can't put back
 

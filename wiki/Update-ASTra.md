@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0-beta.1 or newer. Version 0.4.2 and older can't update themselves, so get a newer one by hand once: see [Update by hand](#update-by-hand).
+This needs ASTra 0.5.0 or newer. Version 0.4.2 and older can't update themselves, so get a newer one by hand once: see [Update by hand](#update-by-hand).
 
 ## What you have at the end
 
@@ -40,7 +40,7 @@ Not now? **Later** asks again the next day. **Skip This Version** asks again whe
 
 ## Update by hand
 
-1. Click **Open Download Page** in the update window, or open the [newest full version](https://github.com/LtCheeseburger/ASTra-Releases/releases/latest). Test versions such as 0.5.0-beta.1 are in the [list of all versions](https://github.com/LtCheeseburger/ASTra-Releases/releases), marked **Pre-release**.
+1. Click **Open Download Page** in the update window, or open the [newest full version](https://github.com/LtCheeseburger/ASTra-Releases/releases/latest). Test versions, such as 0.6.0-beta.1, are in the [list of all versions](https://github.com/LtCheeseburger/ASTra-Releases/releases), marked **Pre-release**.
 2. Download **ASTra-release.zip**.
 3. Right-click it, choose **Extract All…** and pick a new folder. Don't unpack it over the old one.
 4. Start **ASTra.exe** in the new folder. Your settings, games and drafts are there, because Windows keeps them outside the folder.

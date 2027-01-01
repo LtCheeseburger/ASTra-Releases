@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0-beta.1 or newer. It was tested with Blender 4.0 on copies of the game's files. Nobody has seen a changed shape in the game yet.
+This needs ASTra 0.5.0 or newer. It was tested with Blender 4.0 on copies of the game's files. Nobody has seen a changed shape in the game yet.
 
 ## What you have at the end
 

@@ -4,6 +4,8 @@
 
 Checked with ASTra 0.4.1: a test program did the steps in ASTra on a copy of the game. Copying the file into RPCS3 and downloading ASTra weren't part of that.
 
+**Do you play in the PS3 recomp?** Then start with [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md) instead. It shows the same change with fewer steps.
+
 On this page you put Air Force's white jersey picture on its blue home jersey. You need no image program, and afterward you have done everything once: open the game, find something, change it, save it, see it in the game and undo it.
 
 ## Before you start
