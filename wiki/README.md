@@ -46,4 +46,4 @@ Always work on a copy of the game. Pages 1 and 4 show how.
 
 Every page says at the end what has been seen in the game and what hasn't. So far that was RPCS3 with the College Football Revamped mod. Nobody has reported yet how files from ASTra look in the PS3 recomp or on a PS3.
 
-If a button or message looks different on your screen, check your version. Pages 1 to 3 need v0.5.1 or newer. Pages 4 to 8 were written for v0.4.1. All others need v0.5.0 or newer.
+If a button or message looks different on your screen, check your version. Pages 1 and 2 need v0.5.1 or newer, pages 3 and 13 v0.5.2. Pages 4 to 8 were written for v0.4.1. All others need v0.5.0 or newer.

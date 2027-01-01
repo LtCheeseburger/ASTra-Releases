@@ -2,20 +2,22 @@
 
 [All tutorials](README.md)
 
-This page needs ASTra 0.5.1 or newer. A test program made, installed and removed mods on copies of the game. Nobody has started the recomp with one yet, so check yours there.
+This page needs ASTra 0.5.2 or newer. A test program made, installed and removed mods on copies of the game. Nobody has started the recomp with one yet, so check yours there.
 
 ## What you have at the end
 
-Your changes are in one `.astramod` file. You can install them again after a new setup, share them, and remove them again.
+Your changes are in one `.cfbrmod` file. You can install them again after a new setup, share them, and remove them again.
 
 ## Two kinds of mods
 
-| | Made for | Installed with |
+| File | What it holds | Installed with |
 | --- | --- | --- |
-| `.astramod` | ASTra | **Tools > Mods…** in ASTra. It changes the game files and can put them back. |
-| A mod package for the recomp, such as College Football Revamped | The recomp | **Install mod** in the launcher |
+| `.cfbrmod` | Single files, such as a jersey or a helmet. ASTra makes it | **Tools > Mods…** in ASTra. It changes the game files and can put them back |
+| `.pkg` | A whole game mod, such as College Football Revamped | **Install mod** in the launcher |
 
-ASTra can't open or make the launcher's packages, and the launcher can't open `.astramod` files. You can use both: first install the package in the launcher, then open the game in ASTra and install the `.astramod`.
+`.cfbrmod` is the recomp's own format. The recomp version that is out now, PerfTest-Dev-2026-12-31, can't load these files yet, so install them with ASTra.
+
+You can use both kinds: first install the package in the launcher, then open the game in ASTra and install the `.cfbrmod`. ASTra can't open `.pkg` files.
 
 The launcher may use other folders after you install a package. Look at **Disc folder** and **Update folder** again. If they changed, add the game in ASTra again, as in [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md#3-open-the-game-in-astra).
 
@@ -28,7 +30,9 @@ The launcher may use other folders after you install a package. Look at **Disc f
 5. Did you make new uniform parts? Open **Tools > Mods…** again, click **Add changes…**, check the list and click **Add**.
 6. Fill in the version and a description, then click **Export mod…** and choose a place.
 
-Share the `.astramod` file, not the project folder. The project folder also holds files of the game.
+Share the `.cfbrmod` file, not the project folder. The file holds each game file that you changed as a whole, such as one jersey with all its textures.
+
+Mods from ASTra 0.5.0 and 0.5.1 are `.astramod` files. ASTra still installs them. To get a `.cfbrmod`, open your project and export it again.
 
 Did you save changes before you had a project? [Make, share and install a mod](Make-and-install-a-mod.md#make-a-mod) shows how to add them.
 
@@ -36,7 +40,7 @@ Did you save changes before you had a project? [Make, share and install a mod](M
 
 1. Close the game.
 2. In ASTra, choose **Tools > Mods…**, then **Installed mods**.
-3. Click **Install mod…** and choose the `.astramod` file. The list below shows what it replaces and adds.
+3. Click **Install mod…** and choose the `.cfbrmod` file. The list below shows what it replaces and adds.
 4. Click **Apply…**. ASTra shows which files it will write. Click **Apply**.
 5. Does the mod add uniform parts, and is your update folder outside the recomp's folder `game`? Then the recomp needs a new copy of it: [See it in the game](Add-a-uniform-part-to-the-PS3-recomp.md#2-see-it-in-the-game).
 6. In the launcher, click **PLAY**.
@@ -53,7 +57,8 @@ Remove your ASTra mods before you run the recomp's setup again or install a pack
 
 | What happens | What to do |
 | --- | --- |
-| "Other version" | Your game has other files than the maker's, for example because one of you has College Football Revamped. The mod may look wrong. You can allow it with the check box below the list. |
+| "Other version" | Your game has other files than the maker's, for example because one of you has College Football Revamped. You see this mostly with `.astramod` files. The mod may look wrong. You can allow it with the check box below the list. |
+| Two mods change the same thing | The higher one in the list counts. Use **Move up** and **Move down**, then **Apply…**. |
 | ASTra says it is installed, but the game looks the same | Check that ASTra and the launcher use the same **Disc folder** and **Update folder**. |
 | The game looks the same, and the launcher lists mods | A mod that is switched on in the launcher comes before the game's own files. Switch it off and look again. |
 | Only a menu or a common picture still looks old | The game keeps its own copies of some common files, such as the main menu, in the folder `hdcache`. ASTra doesn't change those yet. |
