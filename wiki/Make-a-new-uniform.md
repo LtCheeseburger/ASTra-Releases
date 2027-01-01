@@ -143,7 +143,7 @@ Make your own copy of each part first, as in step 1. Then every part is a round 
 |---|---|---|
 | Pants | **Recolor part…** or **Customize Uniform…** | No options for numbers or finish. |
 | Socks | **Recolor part…** | They aren't in **Customize Uniform…**. |
-| Shoes | **Recolor part…** | Many shoes have no colors of their own and can't be recolored. Copy a pair whose picture shows its own colors. Some pairs have a second picture for higher shoes, called Midcut in **Texture**. Recolor both. A team can have only 8 pairs. |
+| Shoes | **Recolor part…** | Many shoes have no colors of their own and can't be recolored. For those, the Uniform Editor says "shoes use a texture that many schools share". Copy a pair without that note. In v0.4.2 and older, copy a pair whose picture shows its own colors. Some pairs have a second picture for higher shoes, called Midcut in **Texture**. Recolor both. A team can have only 8 pairs. |
 | Gloves | **Recolor part…** | **Glove celebration…** sets the hand sign players make with them. ASTra can't preview it, and it hasn't been seen in the game. |
 
 ## Undo it
