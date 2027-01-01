@@ -15,7 +15,7 @@ Do [Getting started](Getting-started.md) first.
 ## Steps
 
 1. Open your game and choose **Game > Heads**.
-2. Type a part of a name in the search field. Player heads are named like `FLUTIEDOUG`, last name first. Coaches start with `COACHHEAD`. Names such as `5_B_N_006` are heads that many players share.
+2. Type a part of a name in the search field. Player heads are named like `FLUTIEDOUG`, last name first. Coaches start with `COACHHEAD`. Names such as `5_B_N_006` are heads that many players share. Heads that a mod made from another head's scene are listed since ASTra 0.5.3.
 3. Click a head. Drag to turn it, and use the mouse wheel to zoom. Double-click to go back.
 4. To see a head that isn't in the game, click **Open head file…** and choose a file such as `FLUTIEDOUG_BIG.ast` or `FLUTIEDOUG_BIG.ast.edat`.
 5. After you change the file, open it again. ASTra doesn't notice changes by itself.
@@ -33,6 +33,7 @@ Do [Getting started](Getting-started.md) first.
 |---|---|
 | "Missing in the file and in the open game: …" | The head needs these textures and ASTra can't find them. Those parts are gray |
 | "The face has no texture here. …" | The file doesn't say where the skin goes, and the head that does isn't open. Open the whole game folder |
+| "The scene asks for …, which isn't in this file. …" | The head was made from another head's scene, which still asks for that head's textures. ASTra shows the textures in the file. The game may not. In the game's own heads, textures have the names that the scene asks for |
 | "The gray cloth has team colors in the game. …" | A cap or bow. The file doesn't say which team it is for |
 | "… isn't a head." | It's an archive with something else in it, such as a uniform part |
 | "… is damaged." | The file was cut short or changed badly. Export or download it again |
