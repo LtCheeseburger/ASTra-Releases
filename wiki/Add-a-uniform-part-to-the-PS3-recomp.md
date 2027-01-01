@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-Checked with ASTra 0.5.0: the steps in ASTra are the same as in [Duplicate a uniform](Duplicate-a-uniform.md), which a test program did on a copy of the game. Nobody has looked at a new part in the PS3 recomp yet.
+This page needs ASTra 0.5.1 or newer. The steps in ASTra are the same as in [Duplicate a uniform](Duplicate-a-uniform.md), which a test program did on a copy of the game. Nobody has looked at a new part in the PS3 recomp yet.
 
 ## What you have at the end
 
@@ -11,10 +11,9 @@ Air Force has one more helmet. It starts as a copy of an old one, so you can rec
 ## Before you start
 
 - Do [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md) first. It shows how to open the recomp's files, and what **Disc folder** and **Update folder** in the launcher are.
-- ASTra must know the DLC folder. If you clicked **No** to that question, right-click the game in the Game Library, click **Remove Game**, then **Yes**. This deletes no game files. Then add the game again.
-- Is the update folder outside the recomp's own folder? Then it is your original, or the one that RPCS3 uses. Copy the whole `BLUS31159` folder to a new place, choose the copy in the launcher, and add the game in ASTra again with the `DLC` folder in the copy.
+- Is the update folder outside the recomp's own folder? Then it is your original, or the one that RPCS3 uses. Copy the whole `BLUS31159` folder to a new place, choose the copy in the launcher and start the game once. Then add the game in ASTra again, so that ASTra uses the copy too.
 - Make a backup: in File Explorer, copy the `DLC` folder and name the copy `DLC backup`. Put it outside the recomp's folder.
-- Close the game. ASTra 0.5.0 only notices when RPCS3 is running, not the recomp.
+- Close the game. The game reads DLC files only when it starts.
 
 ## 1. Make the part
 

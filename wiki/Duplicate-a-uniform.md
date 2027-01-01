@@ -23,7 +23,7 @@ The example is Air Force. Any other team works the same way, except where the pa
 - Do [Getting started](Getting-started.md) first. It explains working copy, archive, entry, DLC folder and backup.
 - Your working copy needs the DLC folder too, and ASTra has to know it. ASTra asks for it only while you add the game, and calls it **Update/Patch Directory**. If you clicked **No** there, [add the game again](Getting-started.md#you-said-no-to-the-dlc-folder-and-need-it-now). Without this folder ASTra can't make new parts.
 - Make a backup of the DLC folder: in File Explorer, copy `D:\NCAA work\DLC` and name the copy `DLC backup`. You need it to undo things later.
-- Close RPCS3. The game reads DLC files only when it starts.
+- Close the game, and RPCS3 if you use it. The game reads DLC files only when it starts.
 
 ## How a uniform is built
 
@@ -226,7 +226,7 @@ If no `<part` is left in the list and ASTra made the list, delete the list as we
 | "The game already has a part called [name]." | Change the end of **File name**. |
 | "Start the file name with [AIRFOR_]." | Put the team's code back at the start of **File name**. |
 | "Use capital letters, digits and underscores in the file name." | Take out spaces, dashes and other signs. |
-| "Close RPCS3 before changing DLC files." | Close RPCS3, then click **I closed it**. |
+| "Close the game before changing DLC files, and RPCS3 too if you use it." | Close them, then click **I closed it**. |
 | "The uniform list changed. Reopen the team. No part created." | Something else changed the list. Close the Uniform Editor and choose **Game > Uniforms** again. |
 | "The source files changed during scanning. Reopen Teams to rescan." | A part's file is gone, but the list on the left still shows it. Choose **Tools > Refresh Archive View**, then **Game > Uniforms** again. |
 | "Cannot confirm ownership of [path]." | You saved a change to the part, so ASTra won't delete it for you. Undo it by hand. |

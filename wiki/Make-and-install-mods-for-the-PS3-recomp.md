@@ -2,7 +2,7 @@
 
 [All tutorials](README.md)
 
-This needs ASTra 0.5.0 or newer. A test program made, installed and removed mods on copies of the game. Nobody has started the recomp with one yet, so check yours there.
+This page needs ASTra 0.5.1 or newer. A test program made, installed and removed mods on copies of the game. Nobody has started the recomp with one yet, so check yours there.
 
 ## What you have at the end
 
@@ -17,7 +17,7 @@ Your changes are in one `.astramod` file. You can install them again after a new
 
 ASTra can't open or make the launcher's packages, and the launcher can't open `.astramod` files. You can use both: first install the package in the launcher, then open the game in ASTra and install the `.astramod`.
 
-The launcher may use other folders after you install a package. Look at **Disc folder** and **Update folder** again. If they changed, add the game in ASTra again with the new folders, as in [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md#3-open-the-game-in-astra).
+The launcher may use other folders after you install a package. Look at **Disc folder** and **Update folder** again. If they changed, add the game in ASTra again, as in [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md#3-open-the-game-in-astra).
 
 ## Make a mod
 
@@ -34,7 +34,7 @@ Did you save changes before you had a project? [Make, share and install a mod](M
 
 ## Install a mod
 
-1. Close the game. ASTra 0.5.0 only notices when RPCS3 is running, not the recomp.
+1. Close the game.
 2. In ASTra, choose **Tools > Mods…**, then **Installed mods**.
 3. Click **Install mod…** and choose the `.astramod` file. The list below shows what it replaces and adds.
 4. Click **Apply…**. ASTra shows which files it will write. Click **Apply**.

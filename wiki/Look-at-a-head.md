@@ -6,7 +6,7 @@ This needs ASTra 0.5.0 or newer. A test program opened all 790 heads in a copy o
 
 ## What you have at the end
 
-You see a head from the game, or from a file, large and with its skin, eyes and hair. ASTra only reads it.
+You see a head from the game, or from a file, large and with its skin, eyes and hair. ASTra doesn't change the game here.
 
 ## Before you start
 
@@ -19,6 +19,7 @@ Do [Getting started](Getting-started.md) first.
 3. Click a head. Drag to turn it, and use the mouse wheel to zoom. Double-click to go back.
 4. To see a head that isn't in the game, click **Open head file…** and choose a file such as `FLUTIEDOUG_BIG.ast` or `FLUTIEDOUG_BIG.ast.edat`.
 5. After you change the file, open it again. ASTra doesn't notice changes by itself.
+6. To get a head as a file, right-click it in the list, choose **Extract AST…** and pick a folder. ASTra writes `FLUTIEDOUG_BIG.ast` there. This needs ASTra 0.5.1 or newer.
 
 ## Good to know
 
@@ -35,3 +36,5 @@ Do [Getting started](Getting-started.md) first.
 | "The gray cloth has team colors in the game. …" | A cap or bow. The file doesn't say which team it is for |
 | "… isn't a head." | It's an archive with something else in it, such as a uniform part |
 | "… is damaged." | The file was cut short or changed badly. Export or download it again |
+| "qkl_stream.ast is damaged. Heads that can't be read aren't in this list." | Something in that archive is broken. The heads in the list are fine, but get a good copy of the archive, because ASTra can't save into a damaged one |
+| "Can't read … from qkl_stream.ast." for nearly every head, in ASTra 0.5.0 | The same. Update ASTra to see the heads |

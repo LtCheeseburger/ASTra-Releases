@@ -39,7 +39,7 @@ To leave something out, select it and click **Remove from project**. Your game s
 1. Choose **Tools > Mods…**, then **Installed mods**.
 2. Click **Install mod…** and choose the `.astramod` file. The list below shows what it changes.
 3. Click **Apply…**. ASTra shows what happens to each asset and which files it will write.
-4. Close RPCS3, then click **Apply**.
+4. Close the game, and RPCS3 if you use it. Then click **Apply**.
 5. Start the game.
 
 To switch a mod off, clear its check box. To remove it, select it and click **Remove**. Then click **Apply…** again. ASTra puts your old files back.

@@ -4,7 +4,7 @@
 
 This page is for the [PS3 recomp of NCAA Football 14](https://github.com/LtCheeseburger/NCAAFootball14-PS3Recomp), the Windows version that you make from your own copy of the PS3 game. Do you play in RPCS3 or on a PS3? Then start with [Getting started](Getting-started.md).
 
-Checked with ASTra 0.5.0: a test program did parts 3 to 6 and the undo in ASTra, on real game files in the recomp's folders. Nobody has looked at the result in the recomp yet.
+This page needs ASTra 0.5.1 or newer, which finds the recomp by itself. A test program did parts 3 to 6 and the undo in ASTra, on real game files in the recomp's folders. Nobody has looked at the result in the recomp yet.
 
 ## What you have at the end
 
@@ -29,7 +29,7 @@ Where is the disc folder?
 | inside the recomp's own folder, for example in `game` or `installed` | Nothing. This is a copy that belongs to the recomp, and ASTra may change it. Keep the folders you gave to the setup, because they are your originals. |
 | anywhere else | This is your original, or the folder that RPCS3 uses. Copy the whole folder to a new place, such as `D:\NCAA work\disc`. In the launcher, click **Choose…** next to **Disc folder** and choose the copy. |
 
-Keep the launcher open. You need both lines again in part 3.
+Did you choose another folder? Then start the game once from the launcher, so that the launcher remembers it.
 
 ## 2. Get ASTra
 
@@ -41,12 +41,12 @@ You see a window called "ASTra - Game Library".
 
 ## 3. Open the game in ASTra
 
-1. Close the game if it is running. ASTra doesn't notice that by itself.
-2. Click **Add Game**.
-3. Click **Browse...** and choose the folder from the line **Disc folder**. It contains `PS3_GAME`. Don't choose the folder with `ncaa14.exe`.
-4. Click **OK**.
-5. ASTra asks "Optional: Select an update/patch directory for this game." Click **Yes**. Go to the folder from the line **Update folder**, open `USRDIR` and choose `DLC`.
-6. Click the game in the list, then click **Open Game Files**.
+1. Close the game if it is running.
+2. Wait a moment. When no game is in the list yet, ASTra looks for the recomp by itself and shows the folder it found. If it says "keep a copy", look at the table in part 1 again. Then click **Add This Game**.
+3. If nothing appears, or ASTra found several, click **Add Game**. Choose the right one in the list at the top, or click **Browse...** and choose the folder that contains `ncaa14.exe`. Then click **OK**.
+4. Click the game in the list, then click **Open Game Files**.
+
+ASTra takes the disc folder and the update folder from the launcher. You don't have to choose them.
 
 You see the main window. The list on the left shows the game's archives. An archive is one large file with many smaller files in it, and its name ends in `.ast`. Each file inside is called an entry and has a number.
 
@@ -106,10 +106,11 @@ Backups are never deleted for you. When everything works, you can delete the `.b
 
 | What happens | What to do |
 | --- | --- |
-| "This folder does not look like a recognized game root." | You chose the wrong folder. Click **Cancel** and choose the one from the line **Disc folder**. It contains `PS3_GAME`. |
+| "This folder does not look like a recognized game root." | You chose the wrong folder. Click **Cancel** and choose the one that contains `ncaa14.exe`. |
+| "This is the PS3 recomp of NCAA Football 14, but it has no game files yet." | Start `NCAA14-Launcher.exe`, choose your game folders and start the game once. Then add the game again. |
 | No row appears in part 4 | Your game has other uniforms. Clear the box, choose **Selected school** again, click Air Force on the left and type `JERSEYBAKED_COL`. Take any two jerseys from that list. |
 | "[File name] needs a key that ASTra does not have." | Some files in the DLC folder are locked. Click **Cancel** to go on without them. |
-| The jersey is still blue in the game | Look at the line **Disc folder** again. Is it the folder that you opened in ASTra? Then check that `PS3_GAME\USRDIR\qkl_fe2ig.ast` in it has today's date. |
+| The jersey is still blue in the game | Look at the line **Disc folder** again. Did it change after you added the game in ASTra? Then add the game again. Also check that `PS3_GAME\USRDIR\qkl_fe2ig.ast` in it has today's date. |
 | The jersey is still blue, and the launcher lists mods | A mod that is switched on comes before the game's own files. Switch it off in the launcher and look again. |
 | ASTra can't save because the file is in use | The game is still running. Close it and save again. |
 | Your changes are gone | You ran the setup again or installed a mod in the launcher, and the disc folder is a new one now. So keep bigger changes [as a mod](Make-and-install-mods-for-the-PS3-recomp.md). |
