@@ -13,6 +13,7 @@ Air Force's home jersey is white instead of blue. You know how to open the recom
 ## Before you start
 
 - The recomp is set up, and you have started the game once.
+- College Football Revamped is in the recomp's game files. ASTra 0.5.4 and newer don't open a recomp without it. Did you choose **Play without it** in the launcher? Then click **Add College Football Revamped…** there and choose `cfbr-v21.cfbrmod`. This needs ModTest-Alpha-2 or a newer version of the recomp.
 - The drive with the game files has 12 GB of free space. The file you change is 3.6 GB, and ASTra keeps a full copy of it every time you save.
 
 ## 1. Find the game files
@@ -108,6 +109,8 @@ Backups are never deleted for you. When everything works, you can delete the `.b
 | --- | --- |
 | "This folder does not look like a recognized game root." | You chose the wrong folder. Click **Cancel** and choose the one that contains `ncaa14.exe`. |
 | "This is the PS3 recomp of NCAA Football 14, but it has no game files yet." | Start `NCAA14-Launcher.exe`, choose your game folders and start the game once. Then add the game again. |
+| "ASTra works with the PS3 recomp only when College Football Revamped is in its game files" | Close ASTra. In the launcher, click **Add College Football Revamped…** and choose `cfbr-v21.cfbrmod`. If the button isn't there, [update the recomp](https://github.com/LtCheeseburger/NCAAFootball14-PS3Recomp/blob/main/wiki/Update-the-recomp.md) first. |
+| "The recomp was stopped while it put College Football Revamped over the game files." | Start the launcher and click **CONTINUE**. |
 | No row appears in part 4 | Your game has other uniforms. Clear the box, choose **Selected school** again, click Air Force on the left and type `JERSEYBAKED_COL`. Take any two jerseys from that list. |
 | "[File name] needs a key that ASTra does not have." | Some files in the DLC folder are locked. Click **Cancel** to go on without them. |
 | The jersey is still blue in the game | Look at the line **Disc folder** again. Did it change after you added the game in ASTra? Then add the game again. Also check that `PS3_GAME\USRDIR\qkl_fe2ig.ast` in it has today's date. |

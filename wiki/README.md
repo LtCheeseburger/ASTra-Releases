@@ -13,6 +13,8 @@ These pages are for people who have never used ASTra. Where do you play the game
 
 ## For the PS3 recomp
 
+These pages need College Football Revamped in the recomp's game files. The launcher asks for `cfbr-v21.cfbrmod` after the setup.
+
 | | Page | What you have at the end |
 | --- | --- | --- |
 | 1 | [Your first change in the PS3 recomp](Your-first-change-in-the-PS3-recomp.md) | Air Force's home jersey is white. You know how to open the game files, save, play and undo |
